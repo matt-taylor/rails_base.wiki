@@ -1,7 +1,7 @@
 # Setup
 
 ## RailsBase Config file
-RailsBase needs some basic configuration to function. The following configuration file is needed for the insane amount of customization that RailsBase offers
+RailsBase needs some basic configuration to function. The following configuration file is needed for the insane amount of customization that RailsBase offers ([List of Configurable options](https://github.com/matt-taylor/rails_base/blob/main/examples/rails_base_config.rb))
 ```ruby
 # config/initializers/rails_base_config.rb
 RailsBase.configure do |config|
